@@ -1,5 +1,7 @@
 # click-off / hotkey-off
 
+[<kbd>简体中文</kbd>](README.md) | [<kbd>English</kbd>](README_EN.md)
+
 Windows 10/11 熄屏小工具，两个独立程序，可二选一也可同时运行：
 
 - `click-off.exe`：鼠标任意键按一下立即熄屏（`WH_MOUSE_LL` 低级鼠标钩子直接响应）。熄屏瞬间的连击尾巴不会把屏幕点回来；亮屏后点击会再次熄屏；托盘图标右键退出。
@@ -46,4 +48,4 @@ GitHub 上同路线的项目不少，功能定位相近的有：
 - [12noonLLC/ScreenSleeper](https://github.com/12noonLLC/ScreenSleeper)：C#，按闲置或延时关屏。
 - [ricardotejo/MonitorControl](https://github.com/ricardotejo/MonitorControl)：C#，显示器亮度与 DDC 开关。
 
-本项目的区别：零第三方依赖、用系统自带 `csc.exe` 直编、exe 只有几 KB；`click-off` 做了防回弹状态机；`hotkey-off` 松键后触发并带热键占用回退；用 `setup.bat` 的问答式"填表"代替图形设置界面。不足是没有多显示器 DDC 单独控制。
+本项目的区别：零第三方依赖、用系统自带 `csc.exe` 直编、exe 只有几 KB；`click-off` 做了防回弹状态机；`hotkey-off` 松键后触发并带热键占用回退；用 `setup.bat` 的问答式“填表”代替图形设置界面。不足是没有多显示器 DDC 单独控制。
